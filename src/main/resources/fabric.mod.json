@@ -1,38 +1,20 @@
 {
-	"schemaVersion": 1,
-	"id": "podwietlacz",
-	"version": "${version}",
-	"name": "Podświetlacz",
-	"description": "This is an example description! Tell everyone what your mod is about!",
-	"authors": [
-		"Me!"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/podwietlacz/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"pl.podswietlacz.PodWietlacz"
-		],
-		"client": [
-			"pl.podswietlacz.client.PodWietlaczClient"
-		]
-	},
-	"mixins": [
-		"podwietlacz.mixins.json",
-		{
-			"config": "podwietlacz.client.mixins.json",
-			"environment": "client"
-		}
-	],
-	"depends": {
-		"fabricloader": ">=0.20.1",
-		"minecraft": "~1.21.11",
-		"java": ">=21",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "podswietlacz",
+  "version": "1.0.0",
+  "name": "Podswietlacz",
+  "description": "Podswietla spam, przeciaganie znakow i zakazane frazy na chacie.",
+  "authors": ["Ty"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.podswietlacz.PodswietlaczClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
 }
